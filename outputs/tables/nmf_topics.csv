@@ -1,0 +1,13 @@
+topic_id,topic_label,paper_count,share_all_pct,share_2015_2019_pct,share_2020_2025_pct,change_pp,slope_pp_per_yr_2010_2025,trend_p_value,top_terms
+4,Stripe / Yellow Rust (P. striiformis),265,6.41,6.91,10.99,4.08,0.496,0.0011,"stripe, stripe rust, pst, striiformis, rust, striiformis sp, puccinia striiformis, sp tritici, puccinia, sp"
+11,Septoria & Foliar Blotch (Z. tritici),425,10.27,9.24,12.61,3.37,0.366,0.0099,"tritici, septoria, blotch, septoria tritici, graminicola, tritici blotch, spot, stb, zymoseptoria, zymoseptoria tritici"
+8,Defense Signaling & Transcriptomics,705,17.04,15.25,17.68,2.43,0.085,0.718,"expression, protein, defense, induced, genes, gene, proteins, acid, related, transcription"
+7,Sheath Blight (R. solani),191,4.62,3.39,5.7,2.3,0.17,0.1204,"solani, sheath, sheath blight, rhizoctonia, rhizoctonia solani, blight, shb, blight rhizoctonia, ag, ia"
+10,Antifungal Compounds & Chemical Control,257,6.21,5.38,6.86,1.48,0.161,0.0779,"activity, antifungal, compounds, antifungal activity, ml, activities, compound, vitro, isolated, inhibition"
+5,Powdery Mildew (B. graminis),288,6.96,6.53,7.78,1.24,0.234,0.1173,"mildew, powdery, powdery mildew, graminis, blumeria, blumeria graminis, bgt, graminis sp, sp, sp tritici"
+6,Stem Rust & Ug99 Virulence,194,4.69,6.45,6.01,-0.44,0.048,0.6882,"stem rust, stem, rust, ug99, puccinia graminis, pgt, race, graminis, races, graminis sp"
+9,Leaf Rust (P. triticina) Virulence,97,2.34,2.13,1.62,-0.51,-0.067,0.273,"triticina, states, virulence, united states, united, puccinia triticina, phenotypes, virulence phenotypes, plains, great plains"
+3,Bacterial Leaf Blight (X. oryzae),345,8.34,8.78,7.56,-1.23,-0.19,0.0719,"pv, oryzae, oryzae pv, xanthomonas, pv oryzae, xanthomonas oryzae, bacterial, xoo, bacterial blight, blight"
+2,Fusarium Head Blight & Mycotoxins,527,12.74,12.65,9.97,-2.68,-0.708,0.0001,"fusarium, graminearum, fhb, head, head blight, fusarium head, don, fusarium graminearum, blight, deoxynivalenol"
+1,QTL Mapping & Resistance Breeding,495,11.97,9.68,6.13,-3.55,-0.488,0.0001,"markers, chromosome, mapping, qtl, marker, gene, genetic, loci, locus, lines"
+0,Rice Blast Biology & Pathogenicity,348,8.41,13.61,7.1,-6.51,-0.105,0.6275,"blast, magnaporthe, oryzae, magnaporthe oryzae, blast fungus, fungus, fungus magnaporthe, appressorium, pathogenicity, grisea"

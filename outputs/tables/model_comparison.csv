@@ -1,0 +1,3 @@
+model,n_topics,umass_coherence,topic_diversity_top10,selected
+"NMF (TF-IDF, nndsvda)",12,-1.9512,0.925,True
+"LDA (Count, batch VB)",12,-1.694,0.8333,False

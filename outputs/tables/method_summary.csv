@@ -1,0 +1,11 @@
+method,total_papers,share_all_pct,share_2015_2019_pct,share_2020_2025_pct,change_pp,rel_growth_pct
+"Genomics, GWAS & QTL",994,24.03,25.79,26.06,0.27,1.0
+Transcriptomics & Multi-Omics,420,10.15,11.57,18.01,6.44,55.6
+Biocontrol & Microbiome,265,6.41,6.29,8.85,2.56,40.8
+Fungicide & Chemical Control,216,5.22,7.04,7.14,0.1,1.4
+Molecular Diagnostics,184,4.45,4.03,4.33,0.3,7.5
+Epidemiology & Climate Modeling,136,3.29,3.27,5.03,1.76,53.8
+CRISPR & Gene Editing,74,1.79,2.01,5.03,3.02,149.9
+Classical Machine Learning,19,0.46,0.25,0.91,0.65,259.9
+Remote Sensing & UAV,19,0.46,0.38,1.01,0.63,166.6
+Deep Learning & Computer Vision,18,0.44,0.0,1.61,1.61,0.0

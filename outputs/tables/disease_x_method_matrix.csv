@@ -1,0 +1,17 @@
+disease,total_disease_papers,Deep Learning & Computer Vision,Classical Machine Learning,Remote Sensing & UAV,"Genomics, GWAS & QTL",CRISPR & Gene Editing,Transcriptomics & Multi-Omics,Biocontrol & Microbiome,Fungicide & Chemical Control,Epidemiology & Climate Modeling,Molecular Diagnostics
+Rice Blast,1098,8,6,2,169,32,103,69,36,16,29
+Fusarium Head Blight,672,0,3,3,116,7,81,61,61,22,39
+Bacterial Leaf Blight,488,5,4,2,101,28,49,36,14,8,19
+Stripe (Yellow) Rust,447,4,3,6,171,4,44,10,10,29,26
+Powdery Mildew,402,2,2,2,142,2,44,12,12,5,15
+Leaf (Brown) Rust,373,3,0,0,145,0,27,6,17,21,11
+Sheath Blight,252,3,1,2,35,5,27,53,35,4,8
+Stem (Black) Rust,211,1,0,0,98,0,13,2,4,15,7
+Septoria Tritici Blotch,180,0,1,1,34,1,24,11,36,11,10
+Spot Blotch / Tan Spot,110,1,1,0,27,2,5,4,5,6,3
+Rice Tungro,72,3,1,0,3,1,3,0,0,2,10
+Bacterial Leaf Streak,54,0,0,0,7,2,9,6,4,2,4
+Bakanae,49,1,1,2,13,1,6,8,7,5,3
+Brown Spot,44,7,3,2,3,1,2,4,3,1,1
+Wheat Blast,43,0,0,1,9,1,3,6,5,8,2
+False Smut,40,2,0,0,1,2,6,5,3,1,6
