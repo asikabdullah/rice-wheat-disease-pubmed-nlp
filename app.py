@@ -223,8 +223,13 @@ with tab2:
                 color_continuous_scale="RdYlGn",
                 orientation="h",
                 hover_data=["share_pct", "share_2015_2019_pct", "share_2020_2025_pct"],
-                labels={"total_papers": "Matching Papers", "change_pp": "2020–25 vs 2015–19 (pp)"},
+                labels={"total_papers": "Matching Papers", "change_pp": "Shift (pp)", "disease": ""},
             )
+            fig_d.update_layout(
+                margin=dict(l=10, r=10, t=10, b=10),
+                coloraxis_colorbar=dict(title="pp", thickness=12),
+            )
+            fig_d.update_yaxes(automargin=True)
             st.plotly_chart(fig_d, use_container_width=True)
         else:
             st.info("No tagged diseases in the current selection.")
@@ -240,8 +245,13 @@ with tab2:
             color_continuous_scale="RdYlGn",
             orientation="h",
             hover_data=["total_papers", "share_pct", "share_2015_2019_pct", "share_2020_2025_pct"],
-            labels={"change_pp": "Share Shift (pp)", "method": "Method"},
+            labels={"change_pp": "Share Shift (pp)", "method": ""},
         )
+        fig_m.update_layout(
+            margin=dict(l=10, r=10, t=10, b=10),
+            coloraxis_colorbar=dict(title="pp", thickness=12),
+        )
+        fig_m.update_yaxes(automargin=True)
         st.plotly_chart(fig_m, use_container_width=True)
 
     st.subheader("Research White-Space Matrix: Disease × Method")
