@@ -1,5 +1,11 @@
 # Rice & Wheat Disease Literature Mining (PubMed NLP & Topic Modeling)
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://rice-wheat-disease-pubmed-nlp.streamlit.app/)
+[![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+> **Live Interactive Explorer:** [Launch the Streamlit Dashboard](https://rice-wheat-disease-pubmed-nlp.streamlit.app/) — filter 4,137 PubMed abstracts by crop, year, NMF topic, disease, or keyword, explore the 2D semantic map, and jump directly to PubMed papers.
+
 An end-to-end **Natural Language Processing (NLP), Bibliometric Analytics, and Unsupervised Topic Modeling** pipeline analyzing **26 years (2000–2025)** of peer-reviewed plant pathology literature on **rice (*Oryza sativa*)** and **wheat (*Triticum aestivum*)** diseases from the **NCBI PubMed E-utilities API**.
 
 Designed to quantify **which diseases, countries, and research methods are accelerating**, expose **research white-space gaps** (Disease × Method), and provide a reproducible evidence base for graduate plant pathology literature reviews.
